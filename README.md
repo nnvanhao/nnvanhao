@@ -16,7 +16,7 @@
 - 🚀 Building **trading tools**, **web apps**, and **developer dashboards**
 - 🛠 Stack: **React · Next.js · NestJS · Node.js · TypeScript · PostgreSQL**
 - 📈 Side passion: **algorithmic trading** (MT5, DCA bots, stock ranking)
-- 🌐 Portfolio: **[coolsman.dev](https://coolsman.dev/)**
+- 🌐 Portfolio: **[haoit.dev](https://haoit.dev/)**
 - 🌱 Always shipping, always learning
 
 ---
@@ -80,7 +80,7 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-coolsman.dev-0072ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://coolsman.dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-haoit.dev-0072ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://haoit.dev/)
 [![GitHub](https://img.shields.io/badge/GitHub-nnvanhao-181717?style=for-the-badge&logo=github)](https://github.com/nnvanhao)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nnvanhao@gmail.com)
 
