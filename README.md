@@ -12,9 +12,11 @@
 ### 🧑‍💻 About Me
 
 - 🏢 Full-stack developer at **Saigon Technology**, Vietnam
+- 💼 Shipping production web apps end-to-end — **frontend, backend, infra & deployment**
 - 🚀 Building **trading tools**, **web apps**, and **developer dashboards**
 - 🛠 Stack: **React · Next.js · NestJS · Node.js · TypeScript · PostgreSQL**
 - 📈 Side passion: **algorithmic trading** (MT5, DCA bots, stock ranking)
+- 🌐 Portfolio: **[coolsman.dev](https://coolsman.dev/)**
 - 🌱 Always shipping, always learning
 
 ---
@@ -68,14 +70,21 @@
 
 </div>
 
+<div align="center">
+
+[![Trophies](https://github-profile-trophy.vercel.app/?username=nnvanhao&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7)](https://github.com/nnvanhao)
+
+</div>
+
 ---
 
 ### 🤝 Connect
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-coolsman.dev-0072ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://coolsman.dev/)
 [![GitHub](https://img.shields.io/badge/GitHub-nnvanhao-181717?style=for-the-badge&logo=github)](https://github.com/nnvanhao)
-[![Email](https://img.shields.io/badge/Email-Contact-0072ff?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nnvanhao@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nnvanhao@gmail.com)
 
 </div>
 
