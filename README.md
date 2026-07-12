@@ -26,9 +26,7 @@
 | Project | Description |
 |---------|-------------|
 | [nextjs-bull-rank](https://github.com/nnvanhao/nextjs-bull-rank) | 📊 Stock ranking & analysis dashboard |
-| [dca-bot-mt5](https://github.com/nnvanhao/dca-bot-mt5) | 🤖 DCA trading bot for MetaTrader 5 |
 | [dev-panel](https://github.com/nnvanhao/dev-panel) | 🖥 Self-hosted developer control panel |
-| [food-order](https://github.com/nnvanhao/food-order) | 🍜 Food ordering platform |
 
 ---
 
